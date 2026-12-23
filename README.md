@@ -7,7 +7,7 @@
 **在线体验** <https://starlit-christmas-tree-06570.app.workbuddy.host/?sharecode=NKEYVJI2RH>
 
 > GitHub Pages 镜像（国内访问 github.io 通常不稳定，优先用上面这个）：
-> <https://wangxj26.github.io/starlit-christmas-tree/>
+> <https://xiaojian1.github.io/baobao-christmas-tree/>
 
 ![版本选择页](预览-选择页.png)
 
